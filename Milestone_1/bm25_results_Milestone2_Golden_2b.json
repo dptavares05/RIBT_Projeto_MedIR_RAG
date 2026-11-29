@@ -1,0 +1,18 @@
+{
+  "training_dataset": "C:\\Users\\diogu\\Documents\\1uni\\MEI\\RIBT\\RIBT_Projeto_MedIR_RAG\\Milestone_2\\Training\\BioASQ_2013_TaskB\\BioASQ-trainingDataset2b.json",
+  "test_files": [
+    "C:\\Users\\diogu\\Documents\\1uni\\MEI\\RIBT\\RIBT_Projeto_MedIR_RAG\\Milestone_2\\Test\\Task2BGoldenEnriched\\2B1_golden.json",
+    "C:\\Users\\diogu\\Documents\\1uni\\MEI\\RIBT\\RIBT_Projeto_MedIR_RAG\\Milestone_2\\Test\\Task2BGoldenEnriched\\2B2_golden.json",
+    "C:\\Users\\diogu\\Documents\\1uni\\MEI\\RIBT\\RIBT_Projeto_MedIR_RAG\\Milestone_2\\Test\\Task2BGoldenEnriched\\2B3_golden.json",
+    "C:\\Users\\diogu\\Documents\\1uni\\MEI\\RIBT\\RIBT_Projeto_MedIR_RAG\\Milestone_2\\Test\\Task2BGoldenEnriched\\2B4_golden.json",
+    "C:\\Users\\diogu\\Documents\\1uni\\MEI\\RIBT\\RIBT_Projeto_MedIR_RAG\\Milestone_2\\Test\\Task2BGoldenEnriched\\2B5_golden.json"
+  ],
+  "queries_evaluated": 500,
+  "metrics": {
+    "NDCG@5": 0.6556361804718813,
+    "NDCG@10": 0.6360944511840217,
+    "MRR@10": 0.8037746031746029,
+    "MAP": 0.5470270541804017,
+    "Recall@100": 0.8057889374607669
+  }
+}
