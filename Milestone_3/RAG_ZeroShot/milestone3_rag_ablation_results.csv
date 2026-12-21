@@ -1,0 +1,5 @@
+Configuração,Faithfulness,Answer Relevance,Context Precision,Pico VRAM (GB),Latência (ms/query)
+1. Closed-Book (Sem RAG),0.6136,0.8512,,2.24,9879.0
+2. RAG BM25 (k=3),0.4118,0.876,1.0,2.64,7009.4
+3. RAG Hybrid RRF (k=3),0.4583,0.9233,0.9405,2.84,7308.4
+4. RAG Hybrid RRF (k=5),0.4889,0.8169,,3.27,12569.7
